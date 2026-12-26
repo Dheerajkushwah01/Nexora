@@ -31,7 +31,7 @@ Built with Next.js (App Router) and plain CSS. Only three dependencies:
 - **Dashboard** – local display name (typed by each visitor for themselves),
   favourites, saved projects, recently used, download history, dark/light
   theme. Saved in the browser (localStorage). The site collects no sign-in
-  details at all; real login comes later via Supabase Auth (see below).
+  details at all; real login comes later via Supabase Auth.
 - **NEXORA AI** – floating assistant with text and voice input and voice
   replies.
 
@@ -47,65 +47,6 @@ Built with Next.js (App Router) and plain CSS. Only three dependencies:
 
 Until those are connected, the app uses built-in versions and labels them.
 
-## Run it on your computer
-
-```bash
-npm install
-npm run dev
-```
-
-Open http://localhost:3000
-
-## Deploy on Vercel (step by step)
-
-1. Put this folder in a GitHub repository:
-   - Create a new empty repository on github.com (for example `nexora`).
-   - Upload all files from this folder to that repository
-     (GitHub website: **Add file → Upload files**, or use git commands).
-   - Do **not** upload `node_modules` or `.next` — `.gitignore` already
-     excludes them.
-2. Go to **vercel.com** and click **Sign Up → Continue with GitHub**.
-   Log in with your own GitHub account. Never share your password with anyone.
-3. In Vercel, click **Add New → Project**.
-4. Find your `nexora` repository and click **Import**.
-5. Vercel detects Next.js automatically. Do not change build settings.
-6. Click **Deploy** and wait about a minute.
-7. You get a free public link like `https://nexora-xxxx.vercel.app`.
-   Anyone can open it — no login needed to use the platform.
-8. Every future push to GitHub redeploys the site automatically.
-
-**Free plan note:** Vercel's Hobby plan is free for personal, non-commercial
-projects. If you start earning money from the site, upgrade to a paid plan.
-
-## Add environment variables (optional, for real accounts and AI)
-
-In Vercel: **Project → Settings → Environment Variables**. Add the names from
-`.env.example`:
-
-- `NEXT_PUBLIC_SUPABASE_URL`
-- `NEXT_PUBLIC_SUPABASE_ANON_KEY`
-- `SUPABASE_SERVICE_ROLE_KEY` (secret — server only, never share it)
-- `AI_API_KEY` (secret)
-
-Then redeploy: **Deployments → ⋯ → Redeploy**.
-
-## Supabase setup (real login + database)
-
-1. Create a free project at supabase.com.
-2. Open **SQL Editor → New query**, paste everything from
-   `supabase/schema.sql`, and click **Run**.
-   This creates `profiles`, `favourites`, `projects` and `activity` tables
-   with Row Level Security, so each user sees only their own data.
-3. Copy your project URL and anon key from
-   **Project Settings → API** into the Vercel environment variables above.
-4. Manage registered users any time in Supabase under
-   **Authentication → Users**. Only the site owner should have this access.
-
-## Custom domain (optional)
-
-Buy a domain from any registrar, then in Vercel go to
-**Project → Settings → Domains → Add**, type your domain, and add the DNS
-records Vercel shows you at your registrar. HTTPS is set up automatically.
 
 ## Project structure
 
