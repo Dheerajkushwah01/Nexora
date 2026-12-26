@@ -125,27 +125,3 @@ supabase/
 .env.example     Environment variable names (no real values)
 ```
 
----
-
-## Hindi summary (saral bhasha me)
-
-Ye **NEXORA** website ka pura code hai. Isme games, AI tools, website
-builder, software builder, software list, coding zone aur dashboard — sab
-kuch hai. Koi bhi is website ko kholkar apna kaam kar sakta hai.
-
-**Vercel par live karne ke steps:**
-
-1. Is folder ki saari files apne GitHub par ek nayi repository me upload karo.
-2. **vercel.com** par jao aur **Continue with GitHub** se login karo
-   (password kisi ko mat do).
-3. **Add New → Project** dabao, apni repository chuno, **Import** karo.
-4. **Deploy** dabao. Ek minute me tumhe free link milega, jaise
-   `nexora-xxxx.vercel.app`. Ye link sabko bhej sakte ho, koi bhi bina
-   login ke website use kar sakta hai.
-5. Vercel ka free Hobby plan personal use ke liye hai. Paise kamane lago
-   to paid plan lena hoga.
-6. Real login aur database ke liye free **Supabase** project banao,
-   `supabase/schema.sql` wahan chalao, aur keys Vercel ke
-   **Environment Variables** me dalo. Secret keys kabhi GitHub par mat dalo.
-7. Apna domain (jaise `nexora.in`) chahiye to wo alag se kharidkar Vercel
-   ke **Settings → Domains** me jodo.
